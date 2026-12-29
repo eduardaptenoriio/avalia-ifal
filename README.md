@@ -21,8 +21,5 @@ Java, Swing, Maven, MySQL (XAMPP), JCalendar e NetBeans.
 3. Copie `config.exemplo.properties` como `config.properties` e defina a senha do administrador.
 4. Abra o projeto no NetBeans e execute.
 
-## Autoria
-
-Desenvolvi o código. O relatório final do projeto foi feito por minha colega Dai.
 
 Depois da entrega em aula, o projeto foi revisado com apoio de IA para proteger senhas e retirar dados pessoais.
