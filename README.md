@@ -1,6 +1,6 @@
 # AvaliaIFAL
 
-Sistema desktop para criar e responder avaliações escolares. Projeto do curso técnico em Desenvolvimento de Sistemas (IFAL).
+Sistema desktop para criar e responder avaliações escolares. Desenvolvi este projeto como trabalho final de um bimestre na matéria de Programação Orientada a Objetos, no segundo ano do curso técnico em Desenvolvimento de Sistemas (IFAL), e obtive nota máxima.
 
 ## Funcionalidades
 
